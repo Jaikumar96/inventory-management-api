@@ -47,7 +47,7 @@ This API provides complete inventory management functionality for warehouse oper
 ## 🛠️ Installation & Setup
 
 ### 1. Clone the repository
-git clone https://github.com/Jaikumar96/inventory-management-api.git
+git clone https://github.com/YOUR_USERNAME/inventory-management-api.git
 cd inventory-management-api
 
 text
@@ -61,6 +61,8 @@ text
 Copy environment template
 cp .env.example .env
 
+Edit .env file if needed (optional)
+Default settings work for local development
 text
 
 ### 4. Run the application
@@ -220,7 +222,11 @@ text
 - **Choice:** Separated concerns into Controllers → Services → Models
 - **Reason:** Maintainable, testable, and follows SOLID principles
 
-### 4. **Comprehensive Validation**
+### 4. **Custom Error Classes**
+- **Choice:** Created AppError class extending Error
+- **Reason:** Consistent error handling with proper HTTP status codes
+
+### 5. **Comprehensive Validation**
 - **Choice:** Used Joi for request validation
 - **Reason:** Robust validation with custom error messages
 
@@ -265,6 +271,17 @@ curl http://localhost:3000/api/v1/products/low-stock
 
 text
 
+## 🎥 Demo Video
+
+[📹 Watch the API Demo & Code Walkthrough](YOUR_LOOM_VIDEO_LINK_HERE)
+
+The video covers:
+- Live API demonstration
+- Code architecture explanation
+- Testing workflow
+- Error handling examples
+- Design decision rationale
+
 ## 🔮 Future Enhancements
 
 - [ ] Database integration (MongoDB/PostgreSQL)
@@ -277,8 +294,10 @@ text
 
 ## 👨‍💻 Author
 
-**Jaikumar**  
-🐙 [GitHub: @Jaikumar96](https://github.com/Jaikumar96)
+**Your Name**  
+📧 your.email@example.com  
+🔗 [LinkedIn Profile](your-linkedin-url)  
+🐙 [GitHub Profile](your-github-url)
 
 ---
 

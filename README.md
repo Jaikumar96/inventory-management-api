@@ -11,9 +11,9 @@ A robust, backend-heavy API for tracking products in a warehouse, built with **T
 
 This API provides complete inventory management functionality for warehouse operations with robust business logic, proper error handling, and comprehensive validation.
 
-## ✨ Features
+##  Features
 
-### Core Features ✅
+### Core Features 
 - **Full CRUD Operations** for products (Create, Read, Update, Delete)
 - **Product Management** with fields: name, description, stock_quantity
 - **Inventory Logic** with stock quantity validation (prevents negative stock)
@@ -23,14 +23,14 @@ This API provides complete inventory management functionality for warehouse oper
 - **Robust Error Handling** with proper HTTP status codes (400, 404, 500)
 - **Input Validation** using Joi schema validation
 
-### Bonus Features 🎁
+### Bonus Features 
 - **Low Stock Threshold Management** per product
 - **Low Stock Products Endpoint** to identify products below threshold
 - **Comprehensive Unit Tests** with edge case coverage
 - **TypeScript** for enhanced type safety and developer experience
 - **Clean Architecture** with separation of concerns (Models, Services, Controllers, Routes)
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Runtime:** Node.js 18+
 - **Language:** TypeScript
@@ -39,63 +39,63 @@ This API provides complete inventory management functionality for warehouse oper
 - **Testing:** Jest + Supertest
 - **Architecture:** Clean Architecture (Layered)
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js (version 18 or higher)
 - npm or yarn package manager
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/inventory-management-api.git
+```
+git clone https://github.com/Jaikumar96/inventory-management-api.git
 cd inventory-management-api
-
-text
+```
 
 ### 2. Install dependencies
+```
 npm install
-
-text
+```
 
 ### 3. Environment setup
-Copy environment template
+```
 cp .env.example .env
+```
 
 Edit .env file if needed (optional)
 Default settings work for local development
-text
 
 ### 4. Run the application
 
 #### Development mode
+```
 npm run dev
-
-text
-
+```
 #### Production mode
+```
 npm run build
 npm start
+```
 
-text
 
 The API will start on [**http://localhost:3000**](http://localhost:3000)
 
 ## 🧪 Testing
 
 ### Run all tests
+```
 npm test
-
-text
+```
 
 ### Run tests with coverage
+```
 npm run test:coverage
-
-text
-
+```
 ### Run tests in watch mode
-npm run test:watch
 
-text
+```
+npm run test:watch
+```
 
 ### Test Coverage Includes:
 - ✅ Product creation and validation
@@ -108,20 +108,24 @@ text
 ## 📚 API Documentation
 
 ### Base URL
+```
 http://localhost:3000/api/v1
+```
 
-text
 
 ### Health Check
+```
 GET /health
-
-text
+```
 
 ### Products CRUD
 
 #### Create Product
+```
 POST /api/v1/products
 Content-Type: application/json
+```
+```
 
 {
 "name": "Wireless Headphones",
@@ -129,66 +133,71 @@ Content-Type: application/json
 "stock_quantity": 100,
 "low_stock_threshold": 20
 }
-
-text
+```
 
 #### Get All Products
+```
 GET /api/v1/products
-
-text
-
+```
 #### Get Product by ID
+
+```
 GET /api/v1/products/{id}
-
-text
-
+```
 #### Update Product
+```
 PUT /api/v1/products/{id}
 Content-Type: application/json
 
+```
+```
 {
 "name": "Updated Product Name",
 "stock_quantity": 75
 }
-
-text
-
+```
 #### Delete Product
+```
 DELETE /api/v1/products/{id}
-
-text
+```
 
 ### Stock Management
 
 #### Increase Stock
+
+```
 PATCH /api/v1/products/{id}/increase-stock
 Content-Type: application/json
 
+```
+```
 {
 "quantity": 50
 }
-
-text
+```
 
 #### Decrease Stock
+```
 PATCH /api/v1/products/{id}/decrease-stock
 Content-Type: application/json
+```
+```
 
 {
 "quantity": 25
 }
 
-text
+```
 
 ### Bonus Features
 
 #### Get Low Stock Products
+```
 GET /api/v1/products/low-stock
-
-text
+```
 
 ## 🏗️ Project Architecture
-
+```
 src/
 ├── controllers/ # HTTP request handling
 ├── services/ # Business logic layer
@@ -198,10 +207,9 @@ src/
 ├── utils/ # Helper utilities and constants
 ├── types/ # TypeScript type definitions
 └── tests/ # Unit tests
-
-text
-
+```
 ### Design Patterns Used:
+
 - **Dependency Injection** in controllers
 - **Repository Pattern** in services
 - **Error Handling Middleware** for consistent error responses
@@ -233,14 +241,14 @@ text
 ## 🚦 Error Handling
 
 The API returns consistent error responses:
+```
 
 {
 "success": false,
 "message": "Error description",
 "error": "Additional error details"
 }
-
-text
+```
 
 ### Common Error Codes:
 - `400` - Bad Request (validation errors, insufficient stock)
@@ -294,11 +302,6 @@ The video covers:
 
 ## 👨‍💻 Author
 
-**Your Name**  
-📧 your.email@example.com  
-🔗 [LinkedIn Profile](your-linkedin-url)  
-🐙 [GitHub Profile](your-github-url)
-
----
-
-⭐ **If you found this project helpful, please give it a star!**
+**Jaikumar**  
+📧 Jaikumarfocus@gmail.com 
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/jakum/)  
